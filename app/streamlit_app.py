@@ -1062,6 +1062,8 @@ def show_analytics(models, music_data):
                 
                 import plotly.graph_objects as go
                 
+import utils.transport
+import utils.session
                 # Sort by importance
                 indices = np.argsort(importances)[::-1][:10]  # Top 10
                 top_features = [feature_names[i] for i in indices]
